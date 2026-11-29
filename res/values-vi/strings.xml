@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Apollon Client</string>
+    <string name="menu_combat">Chiến đấu</string>
+    <string name="menu_movement">Di chuyển</string>
+    <string name="menu_visuals">Hình ảnh</string>
+    <string name="menu_misc">Khác</string>
+    <string name="menu_settings">Cài đặt</string>
+    <string name="search_hint">Tìm kiếm module...</string>
+
+    <string name="killaura">Aura Giết</string>
+    <string name="mobaura">Aura Quái</string>
+    <string name="autoclicker">Tự Click</string>
+    <string name="rotations">Xoay Nhìn</string>
+    <string name="cps">Tốc độ Đánh (CPS)</string>
+    <string name="range">Khoảng cách</string>
+    <string name="target_look">Nhìn Mục tiêu</string>
+    <string name="antibot">Chống Bot</string>
+    <string name="velocity">Vận tốc Thấp</string>
+
+    <string name="fly">Bay</string>
+    <string name="ladder_fly">Bay Thang</string>
+    <string name="scaffold">Xây Giàn</string>
+    <string name="speed">Tốc độ</string>
+    <string name="no_jump_delay">Không Delay Nhảy</string>
+    <string name="noslow">Không Chậm</string>
+    <string name="blink">Blink</string>
+    <string name="autotool">Tự Tool</string>
+
+    <string name="esp_players">ESP Người chơi</string>
+    <string name="esp_chests">ESP Rương</string>
+    <string name="xray">X-Ray</string>
+    <string name="fullbright">Sáng Full</string>
+    <string name="zoom">Zoom</string>
+    <string name="freecam">Camera Tự do</string>
+    <string name="show_pos">Hiện Tọa độ</string>
+    <string name="death_pos">Chỗ Chết</string>
+    <string name="fps_boost">Tăng FPS</string>
+
+    <string name="autofish">Câu Cá Tự động</string>
+    <string name="fast_drop">Thả Item Nhanh</string>
+    <string name="instant_respawn">Hồi Sinh Ngay</string>
+    <string name="stay_online">Giữ Online</string>
+
+    <string name="font_size">Cỡ chữ</string>
+    <string name="accent_color">Màu nhấn</string>
+    <string name="enable_anim">Bật Animation</string>
+    <string name="language">Ngôn ngữ</string>
+    <string name="hide_watermark">Ẩn Watermark</string>
+    <string name="save_config">Lưu Config</string>
+    <string name="load_config">Tải Config</string>
+</resources>
