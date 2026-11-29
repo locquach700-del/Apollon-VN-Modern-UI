@@ -1,0 +1,48 @@
+Chiến đấu
+Di chuyển
+Hình ảnh
+Khác
+Cài đặt
+Tìm kiếm module...
+
+Aura Giết
+Aura Quái
+Tự Click
+Xoay Nhìn
+Tốc độ Đánh
+Khoảng cách
+Nhìn Mục tiêu
+Chống Bot
+Vận tốc Thấp
+
+Bay
+Bay Thang
+Xây Giàn
+Tốc độ
+Không Delay Nhảy
+Không Chậm
+Blink
+Tự Tool
+
+ESP Người chơi
+ESP Rương
+X-Ray
+Sáng Full
+Zoom
+Camera Tự do
+Hiện Tọa độ
+Chỗ Chết
+Tăng FPS
+
+Câu Cá Tự động
+Thả Item Nhanh
+Hồi Sinh Ngay
+Giữ Online
+
+Cỡ chữ
+Màu nhấn
+Bật Animation
+Ngôn ngữ
+Ẩn Watermark
+Lưu Config
+Tải Config
